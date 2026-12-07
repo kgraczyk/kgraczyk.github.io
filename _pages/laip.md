@@ -28,13 +28,10 @@ Seminar: Fridays, 10:15, room 416
 
 ___2026/2027___
 
-* 21.11.2026
+* 30.11.2026 (this time Monday, 12:00)
+  * title __Basics of AAE__, speaker Adrian Fernandez Duro
+    **Abstract:** Introduction to Adversarial AutoEncoders.
 
-
-* 14.11.2026
-
-
-* 07.11.2026
 
 
 * 23.10.2026 (this time 14:45)
