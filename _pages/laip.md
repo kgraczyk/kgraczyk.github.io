@@ -11,6 +11,8 @@ redirect_from:
 
 _AI for Physics - Make Physics Great Again_
 
+__New version of the LAIP-site can be found here [https://laip-science.org/](https://laip-science.org/)__
+
 * _We work on applications of AI techniques in the physics of fluids, nuclear and particle physics, and supergravity._
 * In particular, we focus on the development of:
     * Deep learning models for studies of porous media
